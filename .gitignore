@@ -1,0 +1,18 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Test and build files
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+# Private configuration - never upload real secrets
+.env
+.env.*
+!.env.example
+# Common editor / operating-system files
+.DS_Store
+Thumbs.db
